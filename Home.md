@@ -18,3 +18,5 @@ Combat
 > Swords
 
 (You can see these on the sidebar too)
+
+Version Française [ici](github.com/loulou310/simple-ores/wiki/Home-FR)
