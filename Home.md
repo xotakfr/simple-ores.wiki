@@ -1,2 +1,2 @@
-# Welcome to the simple-ores wiki!
+# Welcome to the simples gems wiki!
 
